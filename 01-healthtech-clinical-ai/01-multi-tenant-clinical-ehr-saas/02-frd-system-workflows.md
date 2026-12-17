@@ -9,14 +9,18 @@
 
 ## 2. End-to-End Clinical Workflow
 
+<div align="center">
+
 ```mermaid
-flowchart TD
+flowchart LR
     A[Patient Intake / Face Sheet] --> B[Eligibility Check]
     B --> C[Ambient AI Consultation]
     C --> D[SOAP Note & ICD-10 Draft]
     D --> E[Doctor Review & Sign-Off]
     E --> F[FHIR Write-Back & e-Rx]
 ```
+
+</div>
 ```
 
 ## 3. API & Integration Contracts
