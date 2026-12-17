@@ -15,7 +15,7 @@ flowchart LR
     D --> E[Doctor Review & Sign-Off]
     E --> F[FHIR Write-Back & e-Rx]
 
-    ## 3. API & Integration Contracts
+ ## 3. API & Integration Contracts
 
 | Integration | Protocol | Purpose |
 | :--- | :--- | :--- |
