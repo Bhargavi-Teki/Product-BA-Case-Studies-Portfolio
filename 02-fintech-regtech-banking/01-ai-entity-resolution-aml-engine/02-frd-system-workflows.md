@@ -9,3 +9,11 @@ flowchart LR
     C --> E[Jurisdiction Calibration & Risk Score]
     D --> E
     E --> F[Ranked JSON Response < 3s P95]
+```
+## 2. API & Data Contracts
+
+| Endpoint / Service | Method / Protocol | Purpose & Key Constraint |
+| :--- | :--- | :--- |
+| `/v1/screen` | POST (REST/JSON) | Parallel sanctions & UBO screening; target P95 < 3.0s |
+| `/v1/health` | GET (REST/JSON) | Dependency liveness check (OpenSearch, Neo4j, Postgres) |
+| ETL Pipeline | Batch / Streaming | SHA-256 record deduplication & MD5 deterministic GEID assignment |
