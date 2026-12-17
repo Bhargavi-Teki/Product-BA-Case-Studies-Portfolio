@@ -9,8 +9,8 @@ flowchart LR
     C -- No --> E[Reject & Re-Quote]
     D --> F[OpenPayd/BVNK vIBAN / Baanx Card Webhook]
     D --> G[XDC XRC-20 Mint/Burn via Utila MPC]
+```
 
-```mermaid
 ## 2. Integration & Rail Contracts
 
 | Module | Provider / Protocol | Responsibility |
