@@ -18,7 +18,6 @@ flowchart LR
     C --> D[SOAP Note & ICD-10 Draft]
     D --> E[Doctor Review & Sign-Off]
     E --> F[FHIR Write-Back & e-Rx]
-```
 
 </div>
 ```
