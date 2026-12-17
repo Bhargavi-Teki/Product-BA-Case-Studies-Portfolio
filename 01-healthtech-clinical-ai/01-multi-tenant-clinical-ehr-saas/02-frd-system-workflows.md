@@ -15,3 +15,10 @@ flowchart LR
     D --> E[Doctor Review & Sign-Off]
     E --> F[FHIR Write-Back & e-Rx]
 
+    ## 3. API & Integration Contracts
+
+| Integration | Protocol | Purpose |
+| :--- | :--- | :--- |
+| External EHR (PointClickCare / Epic) | HL7 / FHIR | Pre-visit sync & post-visit write-back |
+| e-Prescribing (Surescripts) | NCPDP / REST | Electronic prescription routing |
+
